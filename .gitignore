@@ -9,15 +9,15 @@ venv/
 ENV/
 pip-selfcheck.json
 
-# Yapılandırma dosyaları (hassas bilgiler içerebilir)
+# Configuration files may contain secrets
 trakt_config.json
 config.ini
 *.secret
 
-# IDE dosyaları
+# IDE files
 .vscode/
 .idea/
 
-# İşletim sistemi dosyaları
+# Operating system files
 .DS_Store
 Thumbs.db
