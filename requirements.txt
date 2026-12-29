@@ -1,3 +1,1 @@
-requests
-# If using PyTrakt
-# PyTrakt
+requests>=2.31.0,<3.0.0

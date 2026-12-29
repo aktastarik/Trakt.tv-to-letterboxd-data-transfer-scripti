@@ -1,18 +1,33 @@
 # Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
 .Python
+.venv/
 env/
 venv/
 ENV/
 pip-selfcheck.json
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Configuration files may contain secrets
+# Secrets, environment files, and cached OAuth tokens
+.env
+.env.*
+!.env.example
 trakt_config.json
+trakt_tokens.json
+*token*.json
 config.ini
 *.secret
+
+# Generated exports
+letterboxd-export/
+*.csv
 
 # IDE files
 .vscode/
